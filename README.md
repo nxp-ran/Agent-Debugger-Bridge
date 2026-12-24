@@ -6,6 +6,12 @@ AI 可以读写串口、调用下载工具，桌面同步显示串口日志和�
 
 工具负责独占物理 COM 口。同一份收发事件可以被桌面终端和多个本地 AI 客户端同时读取。AI 读的是数据，不是截图，也不需要重新打开 COM 口。不连接 AI 时，窗口仍可当普通串口工具使用。
 
+## 软件界面
+
+![Agent Debugger Bridge 主界面：两个串口终端、USB 探针、固件下载进度和调试调用记录](./docs/workbench.jpg)
+
+*截图中的串口输出和下载记录均为模拟数据。*
+
 ## 直接运行（Windows x64）
 
 从 [GitHub Releases](https://github.com/nxp-ran/Agent-Debugger-Bridge/releases/latest) 下载 Windows x64 压缩包，解压后双击 `AgentDebuggerBridge.exe`。不需要安装 Python；串口和 J-Link/DAPLink 仍使用设备原来的 Windows 驱动和厂商工具。
