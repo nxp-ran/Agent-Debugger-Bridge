@@ -1,5 +1,7 @@
 # Agent Debugger Bridge
 
+简体中文 | [English](./README.en.md)
+
 **AI 硬件调试桥 · 串口终端 · 固件下载 · 调试监控**
 
 AI 可以读写串口、调用下载工具，桌面同步显示串口日志和下载进度。
